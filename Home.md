@@ -71,7 +71,9 @@ mysql_secure_installation
 ```
 ### PHP扩展(PHP extension)
 ```
-# 默认已安装部分扩展在目录：/usr/local/php7/lib/php/extensions/no-debug-non-zts-20170718/
+# 默认已安装部分扩展在目录：
+/usr/local/php5/lib/php/extensions/no-debug-non-zts-YYYYMMDD/
+/usr/local/php7/lib/php/extensions/no-debug-non-zts-YYYYMMDD/
 # 如果要启用指定扩展，则需要修改php.ini，加上
 extension=xxx.so
 # xxx为PHP扩展的文件名，然后重启php
