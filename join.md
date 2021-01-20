@@ -18,3 +18,5 @@
    QQ群: 669756510
    email: 67065435@qq.com
    ```
+
+1. 感谢[JetBrains](https://www.jetbrains.com/)伟大而无私的奉献。
