@@ -20,20 +20,12 @@
    email: 67065435@qq.com
    ```
 
-1. 感谢[JetBrains](https://www.jetbrains.com/)伟大而无私的奉献。
-1. 感谢[Github](https://github.com/)伟大而无私的奉献。
-1. 感谢[CentOS](https://www.centos.org/)伟大而无私的奉献。
-1. 感谢[Nginx](https://www.nginx.com/)伟大而无私的奉献。
-1. 感谢[MySQL](https://www.mysql.com/)伟大而无私的奉献。
-1. 感谢[PHP](https://www.php.net/)伟大而无私的奉献。
-
-
 1. 感谢
 
 |名称|LOGO|官网|
 |---|---|---|
 |JetBrains||[https://www.jetbrains.com/](https://www.jetbrains.com/)|
-|Github||[https://github.com/](https://github.com/)|
+|Github|<image src="https://github.com/fluidicon.png" style="width:auto;height:50px;" />|[https://github.com/](https://github.com/)|
 |CentOS||[https://www.centos.org/](https://www.centos.org/)|
 |Nginx||[https://www.nginx.com/](https://www.nginx.com/)|
 |MySQL||[https://www.mysql.com/](https://www.mysql.com/)|
