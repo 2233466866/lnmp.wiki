@@ -22,11 +22,11 @@
 
 1. 感谢
 
-|名称|LOGO|官网|
-|---|---|---|
-|JetBrains||[https://www.jetbrains.com/](https://www.jetbrains.com/)|
-|Github|![github](https://ss0.baidu.com/94o3dSag_xI4khGko9WTAnF6hhy/baike/s=220/sign=d034324c01f79052eb1f403c3cf2d738/0dd7912397dda1445da42dedbab7d0a20df486c4.jpg)|[https://github.com/](https://github.com/)|
-|CentOS||[https://www.centos.org/](https://www.centos.org/)|
-|Nginx||[https://www.nginx.com/](https://www.nginx.com/)|
-|MySQL||[https://www.mysql.com/](https://www.mysql.com/)|
-|PHP||[https://www.php.net/](https://www.php.net/)|
+|名称|官网|
+|---|---|
+|JetBrains|[https://www.jetbrains.com/](https://www.jetbrains.com/)|
+|Github|[https://github.com/](https://github.com/)|
+|CentOS|[https://www.centos.org/](https://www.centos.org/)|
+|Nginx|[https://www.nginx.com/](https://www.nginx.com/)|
+|MySQL|[https://www.mysql.com/](https://www.mysql.com/)|
+|PHP|[https://www.php.net/](https://www.php.net/)|
