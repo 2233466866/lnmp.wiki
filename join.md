@@ -31,9 +31,9 @@
 1. 感谢
 |名称|LOGO|官网|
 |---|---|---|
-|JetBrains||https://www.jetbrains.com/|
-|Github||https://www.jetbrains.com/|
-|CentOS||https://www.centos.org/|
-|Nginx||https://www.nginx.com/|
-|MySQL||https://www.mysql.com/|
-|PHP||https://www.php.net/|
+|JetBrains||[JetBrains](https://www.jetbrains.com/|
+|Github||[Github](https://github.com/)|
+|CentOS||[CentOS](https://www.centos.org/)|
+|Nginx||[Nginx](https://www.nginx.com/)|
+|MySQL||[MySQL](https://www.mysql.com/)|
+|PHP||[PHP](https://www.php.net/)|
