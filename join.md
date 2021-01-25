@@ -20,13 +20,13 @@
    email: 67065435@qq.com
    ```
 
-1. 感谢
+## 感谢(Thanks)
 
-|名称|官网|
-|---|---|
-|JetBrains|[https://www.jetbrains.com/](https://www.jetbrains.com/)|
-|Github|[https://github.com/](https://github.com/)|
-|CentOS|[https://www.centos.org/](https://www.centos.org/)|
-|Nginx|[https://www.nginx.com/](https://www.nginx.com/)|
-|MySQL|[https://www.mysql.com/](https://www.mysql.com/)|
-|PHP|[https://www.php.net/](https://www.php.net/)|
+    |名称|官网|
+    |---|---|
+    |JetBrains|[https://www.jetbrains.com/](https://www.jetbrains.com/)|
+    |Github|[https://github.com/](https://github.com/)|
+    |CentOS|[https://www.centos.org/](https://www.centos.org/)|
+    |Nginx|[https://www.nginx.com/](https://www.nginx.com/)|
+    |MySQL|[https://www.mysql.com/](https://www.mysql.com/)|
+    |PHP|[https://www.php.net/](https://www.php.net/)|
