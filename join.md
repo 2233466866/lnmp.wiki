@@ -23,10 +23,17 @@
 1. 感谢[JetBrains](https://www.jetbrains.com/)伟大而无私的奉献。
 1. 感谢[Github](https://github.com/)伟大而无私的奉献。
 1. 感谢[CentOS](https://www.centos.org/)伟大而无私的奉献。
-1. 感谢[Nginx](https://www.nginx.com//)伟大而无私的奉献。
+1. 感谢[Nginx](https://www.nginx.com/)伟大而无私的奉献。
 1. 感谢[MySQL](https://www.mysql.com/)伟大而无私的奉献。
 1. 感谢[PHP](https://www.php.net/)伟大而无私的奉献。
 
+
+1. 感谢
 |名称|LOGO|官网|
 |---|---|---|
-|1|2|3|
+|JetBrains||https://www.jetbrains.com/|
+|Github||https://www.jetbrains.com/|
+|CentOS||https://www.centos.org/|
+|Nginx||https://www.nginx.com/|
+|MySQL||https://www.mysql.com/|
+|PHP||https://www.php.net/|
