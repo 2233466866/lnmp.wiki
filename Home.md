@@ -84,3 +84,6 @@ systemctl restart php7
 # 各版本详细信息请参考
 https://github.com/2233466866/lnmp/wiki
 ```
+## If you like this image, please give me two stars.
+1. [https://github.com/2233466866/lnmp](https://github.com/2233466866/lnmp).
+1. [https://hub.docker.com/r/2233466866/lnmp](https://hub.docker.com/r/2233466866/lnmp).
