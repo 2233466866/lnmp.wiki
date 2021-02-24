@@ -8,3 +8,5 @@
 ### [1.8](https://github.com/2233466866/lnmp/wiki/1.8)
 ### [1.9](https://github.com/2233466866/lnmp/wiki/1.9)
 ### [1.9-nosql](https://github.com/2233466866/lnmp/wiki/1.9-nosql)
+### [1.10-nosql](https://github.com/2233466866/lnmp/wiki/1.10-nosql)
+### [1.11-nosql](https://github.com/2233466866/lnmp/wiki/1.11-nosql)
