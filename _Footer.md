@@ -7,4 +7,5 @@
 |CentOS|[https://www.centos.org/](https://www.centos.org/)|
 |Nginx|[https://www.nginx.com/](https://www.nginx.com/)|
 |MySQL|[https://www.mysql.com/](https://www.mysql.com/)|
+|Redis|[https://redis.io/](https://redis.io/)|
 |PHP|[https://www.php.net/](https://www.php.net/)|
