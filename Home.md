@@ -2,7 +2,10 @@
 ## 使用教程(Quick start)
 ### 下载(Download)
 ```
+# 主流版本
 docker pull 2233466866/lnmp
+# nosql版本
+docker pull 2233466866/lnmp:1.9-nosql
 ```
 ### 启动(Start)
 ```
@@ -44,12 +47,7 @@ password=`cat /var/log/mysqld.log|grep 'A temporary password'`;password=${passwo
 ```
 ### 初始化(initialize)
 ```
-# 请及时修改Mysql的密码(默认并未重置密码和初始化)
-password=`cat /var/log/mysqld.log|grep 'A temporary password'`
-password=${password:91}
-echo -e "${password}\n${password}\n${password}\nn\ny\ny\ny\ny\n"
-# 以上三条命令的输出为以下命令的输入
-mysql_secure_installation
+如你的mysql数据是全新的，那么你可以在^1.11 or ^1.11-nosql版本中，使用 mysql_init 脚本将数据库密码初始化为：ASDFqwer1234####
 ```
 ### 警告(Warning)
 ```
@@ -67,23 +65,13 @@ mysql_secure_installation
 /usr/local/php7/lib/php.ini
 /usr/local/php7/etc/php-fpm.conf
 /usr/local/php7/etc/php-fpm.d/www.conf
+# 如对配置文件比较熟悉，也可以通过宿主机挂载使用自定义的配置文件
 ```
 ### PHP扩展(PHP extension)
 ```
-# 默认已安装部分扩展在目录：
-/usr/local/php5/lib/php/extensions/no-debug-non-zts-YYYYMMDD/
-/usr/local/php7/lib/php/extensions/no-debug-non-zts-YYYYMMDD/
+# 默认已安装部分扩展在目录：/usr/local/php7/lib/php/extensions/no-debug-non-zts-20170718/
 # 如果要启用指定扩展，则需要修改php.ini，加上
 extension=xxx.so
 # xxx为PHP扩展的文件名，然后重启php
 systemctl restart php7
 ```
-### 版本(Version)
-```
-# 各版本详细信息请参考
-https://github.com/2233466866/lnmp/wiki
-```
-### If you like this image, please give me two stars.
-1. [https://github.com/2233466866/lnmp](https://github.com/2233466866/lnmp).
-1. [https://hub.docker.com/r/2233466866/lnmp](https://hub.docker.com/r/2233466866/lnmp).
-### Build time(2020-02-03)
