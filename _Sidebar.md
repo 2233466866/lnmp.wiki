@@ -1,6 +1,6 @@
 ### [Home](https://github.com/2233466866/lnmp/wiki)
-### [1.11](https://github.com/2233466866/lnmp/wiki/1.12)
-### [1.11-nosql](https://github.com/2233466866/lnmp/wiki/1.12-nosql)
+### [1.12](https://github.com/2233466866/lnmp/wiki/1.12)
+### [1.12-nosql](https://github.com/2233466866/lnmp/wiki/1.12-nosql)
 ### [1.11](https://github.com/2233466866/lnmp/wiki/1.11)
 ### [1.11-nosql](https://github.com/2233466866/lnmp/wiki/1.11-nosql)
 ### [1.10](https://github.com/2233466866/lnmp/wiki/1.10)
