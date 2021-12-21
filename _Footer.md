@@ -3,7 +3,6 @@
 |名称|官网|
 |---|---|
 |Github|[https://github.com/](https://github.com/)|
-|JetBrains|[https://www.jetbrains.com/](https://www.jetbrains.com/)|
 |阿里巴巴|[https://cr.console.aliyun.com/](https://cr.console.aliyun.com/)|
 |Docker|[https://hub.docker.com/](https://hub.docker.com/)|
 |CentOS|[https://www.centos.org/](https://www.centos.org/)|
