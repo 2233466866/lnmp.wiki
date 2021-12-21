@@ -3,14 +3,11 @@
 1. 如果您喜欢这个项目，欢迎您加入我们，我们的工作是无偿的，但您可以享受到以下权益
     1. 参与开发决策；
     1. 优先了解下一步开发方向；
-    1. [JetBrains](https://www.jetbrains.com/)新产品发布会的邀请函(亚洲地区)；
-    1. 免费使用[JetBrains](https://www.jetbrains.com/)的所有产品(仅用于与本项目相关的源代码)
 
 1. 如果您喜欢这个项目，欢迎您加入我们，我们的工作是无偿的，另外您还需要受到以下约束
-    1. 详细了解PHP Nginx Mysql Linux相关技术；
     1. 有责任心，能够主动或与团队成员协商克服困难；
+    1. 详细了解PHP Nginx Mysql Redis Linux相关技术；
     1. 尊重开源精神，如果您无法做出保证尊重他人的劳动成果，我们将拒绝您加入我们的团队；
-    1. 严格遵守[TOOLBOX SUBSCRIPTION AGREEMENT FOR OPEN SOURCE PROJECTS](https://account.jetbrains.com/licenseAgreements/order/4nmfvv28sqhzh5xkfo2uvrjso)
 
 1. 加入我们的方式
    ```
