@@ -4,8 +4,12 @@
 ```
 # 主流版本
 docker pull 2233466866/lnmp
+docker pull 2233466866/lnmp:1.13
 # nosql版本
-docker pull 2233466866/lnmp:1.9-nosql
+docker pull 2233466866/lnmp:nosql
+docker pull 2233466866/lnmp:1.13-nosql
+# PHP更新
+lnmp-1.13版,PHP版本使用7.4
 ```
 ### 启动(Start)
 ```
@@ -38,6 +42,7 @@ ps aux|grep php-fpm
 systemctl status nginx
 systemctl status mysqld
 systemctl status php7
+systemctl status redis
 ```
 ### 初始密码(Default password)
 ```
@@ -47,7 +52,10 @@ password=`cat /var/log/mysqld.log|grep 'A temporary password'`;password=${passwo
 ```
 ### 初始化(initialize)
 ```
-如你的mysql数据是全新的，那么你可以在^1.11 or ^1.11-nosql版本中，使用 mysql_init 脚本将数据库密码初始化为：ASDFqwer1234####
+如你的mysql数据是全新的，那么你可以在^1.11 or ^1.11-nosql版本中，使
+用 mysql_init 脚本将数据库密码初始化为：ASDFqwer1234####，该脚本如无
+法正常运行，请通过上一步获取的初始密码，用mysql_secure_installation
+手动初始化mysql。
 ```
 ### 警告(Warning)
 ```
@@ -74,4 +82,9 @@ password=`cat /var/log/mysqld.log|grep 'A temporary password'`;password=${passwo
 extension=xxx.so
 # xxx为PHP扩展的文件名，然后重启php
 systemctl restart php7
+```
+### 版本(Version)
+```
+# 各版本详细信息请参考
+https://github.com/2233466866/lnmp/wiki
 ```
